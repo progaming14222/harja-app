@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "651381493883",
+    "project_id": "haraja-7fadf",
+    "storage_bucket": "haraja-7fadf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651381493883:android:b523a8f06fd9c9d9a192de",
+        "android_client_info": {
+          "package_name": "com.haraja.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "651381493883-3a1a499trhieac6mb29emv3dru3gts10.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.haraja.app",
+            "certificate_hash": "b20a72e3a497316fa558331872d1483e5624168d"
+          }
+        },
+        {
+          "client_id": "651381493883-6upbqjakc5ip65h6titdusdvskpko429.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ehNdYY-1lxRCl2C91_awyZ9RTaOP0Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "651381493883-6upbqjakc5ip65h6titdusdvskpko429.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "651381493883-gj62ni4ho9og3emsh063ohtgkhmpu1v1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
